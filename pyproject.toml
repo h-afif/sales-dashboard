@@ -1,0 +1,10 @@
+[project]
+name = "sales-dashboard"
+version = "0.1.0"
+description = "An interactive Sales Analytics Dashboard built with Streamlit, Pandas, and Plotly"
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = [
+    "pandas>=2.3.3",
+    "streamlit>=1.57.0",
+]
