@@ -67,7 +67,7 @@ This project uses **`uv`** for fast and reliable dependency management.
 
 ### 1. Clone the Repository
 ```bash
-git clone https://github.com/your-username/sales-dashboard.git
+git clone https://github.com/h-afif/sales-dashboard.git
 cd sales-dashboard
 ```
 
